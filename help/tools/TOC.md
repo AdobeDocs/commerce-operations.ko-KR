@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
+source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
 workflow-type: tm+mt
-source-wordcount: '11453'
+source-wordcount: '11495'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,9 @@ ht-degree: 0%
       - [ACP2E-4741: 연결된 제품을 저장하면 사용자 지정 스톡으로 상점 첫 화면에서 다른 제품이 숨겨집니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5300: 관리자 패널 주문 그리드 키워드 검색에서 여러 주문 번호에 대한 결과가 반환되지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+      - [ACP2E-5092: 영역이 없는 회사 주소는 국가 영역이 추가된 후 오류를 발생시킵니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
+      - [ACP2E-5075: 범주 기반 장바구니 가격 규칙 초과 할인 동적 가격 번들 하위 항목](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077: 동시 customerCart GraphQL 쿼리 또는 POST /V1/carts/mine REST 요청은 중복 활성 카트를 생성합니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: 클라이언트 IP 주소가 올바르게 확인되지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
       - [ACP2E-4929: 제품 비교 페이지의 속성 레이블에 현재 보기 대신 다른 저장소 보기의 번역이 표시됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)

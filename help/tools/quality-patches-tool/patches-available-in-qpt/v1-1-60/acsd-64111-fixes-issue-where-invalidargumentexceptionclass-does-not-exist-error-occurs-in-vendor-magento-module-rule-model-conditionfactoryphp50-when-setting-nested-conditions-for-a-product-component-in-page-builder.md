@@ -1,24 +1,21 @@
 ---
-title: 'ACSD-64111:  [!DNL Page Builder]에서 제품 구성 요소에 대한 중첩 조건을 설정할 때 *InvalidArgumentException: 클래스가 없음* 오류를 수정합니다'
+title: 'ACSD-64111: [!DNL Page Builder]에서 제품 구성 요소에 대한 중첩 조건을 설정할 때 *InvalidArgumentException: 클래스가 없음* 오류를 수정합니다'
 description: ACSD-64111 패치를 적용하여 페이지 빌더의 제품 위젯 조건에 조건 조합을 추가하면 vendor/magento/module-rule/Model/ConditionFactory.php에 클래스가 없으므로 InvalidArgumentException이 발생하는 Adobe Commerce 문제를 해결합니다.
 feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '398'
 ht-degree: 0%
-
 ---
-
 # ACSD-64111: [!DNL Page Builder]에서 제품 구성 요소에 대한 중첩 조건을 설정할 때 *InvalidArgumentException: 클래스가 존재하지 않습니다* 오류가 수정되었습니다.
 
 ACSD-64111 패치가 [!DNL Page Builder]에서 제품 구성 요소에 대한 중첩 조건을 설정할 때 `vendor/magento/module-rule/Model/ConditionFactory.php:50`에서 *InvalidArgumentException: 클래스가 존재하지 않습니다* 오류가 발생하는 문제를 해결했습니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60이 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-64111입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
 
 ## 영향을 받는 제품 및 버전
 
-**Adobe Commerce 버전에 대한 패치가 만들어졌습니다.**
 
 * Adobe Commerce(모든 배포 방법) 2.4.6-p8
 
