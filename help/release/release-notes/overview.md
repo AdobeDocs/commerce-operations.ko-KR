@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0266f36925944eeb0e05b1d778b9a32560e16d7f
+source-git-commit: a75b2c1611fe02259f78779641696859456c8008
 workflow-type: tm+mt
-source-wordcount: '545'
+source-wordcount: '569'
 ht-degree: 1%
 ---
 
@@ -29,6 +29,10 @@ ht-degree: 1%
 
 - [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)
 - [Adobe Commerce Optimizer](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/release-notes)
+
+**설명서 업데이트**
+
+Experience League 및 Adobe Developer 사이트의 Adobe Commerce 설명서에 대한 최근 업데이트의 통합 색인은 [설명서 업데이트](../documentation-updates.md)를 참조하십시오.
 
 >[!ENDSHADEBOX]
 
@@ -71,7 +75,7 @@ ht-degree: 1%
             <li><a href="https://experienceleague.adobe.com/docs/commerce/catalog-service/release-notes">카탈로그 서비스</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/live-search/release-notes">라이브 검색</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/payment-services/release-notes">결제 서비스</a></li>
-            <li><a href="https://experienceleague.adobe.com/ko/docs/commerce/aem-assets-integration/release-notes">Commerce/a&gt;용 AEM Assets 통합</li>
+            <li><a href="https://experienceleague.adobe.com/ko/docs/commerce/aem-assets-integration/release-notes">Commerce용 AEM Assets 통합</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/product-recommendations/release-notes">제품 추천</a></li>
             <li><a href="https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/release-notes">SaaS 데이터 내보내기 서비스</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/user-guides/integration-services/saas">Commerce 서비스 커넥터</a></li>
