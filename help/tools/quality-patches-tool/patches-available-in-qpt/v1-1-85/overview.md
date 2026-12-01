@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.85'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.85에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.85'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.85에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '356'
 ht-degree: 0%
 ---
 
@@ -66,11 +66,11 @@ QPT v1.1.85에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: 동시 `customerCart` GraphQL 쿼리 또는 `POST /V1/carts/mine` REST 요청이 아직 활성 카트가 없는 고객에 대해 중복 활성 카트를 만드는 문제를 해결했습니다.
 1. **ACP2E-5088**: 세션이 만료되면 고객의 영구 장바구니가 지워지는 문제를 해결합니다.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: 클라이언트 IP 주소가 올바르게 확인되지 않는 문제를 해결했습니다.
-1. **ACP2E-5092**: 지역 없이 저장된 회사 주소의 해당 국가에 지역이 추가되면 **[!UICONTROL Company Profile]** 페이지와 관리자 고객 편집 페이지에 오류가 표시되는 문제가 해결되었습니다.
+1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: 지역 없이 저장된 회사 주소의 국가에 지역이 추가되면 회사 프로필 페이지 및 관리자 고객 편집 페이지에 오류가 표시되는 문제가 해결되었습니다.
 1. **ACP2E-5124**: **[!UICONTROL Validation Strategy]**&#x200B;이(가) **[!UICONTROL Stop on Error]**(으)로 설정되어 있을 때 유효성 검사가 실패한 후 유효성 검사 결과에서 **[!UICONTROL Import]** 단추를 사용할 수 있는 문제를 해결했습니다.
 1. **AC-17456**: 관리 패널의 **[!UICONTROL Design Configuration]** 페이지에서 **[!UICONTROL Global]** 범위를 편집하면 PHP 8.4 및 8.5에서 *HTTP 500* 오류가 반환되는 문제가 해결되었습니다.
 1. **ACP2E-5212**: **[!UICONTROL Quick Order]**&#x200B;에서 확장명이 `.csv`인 CSV가 아닌 파일을 허용하는 문제를 해결했습니다.
-1. **ACP2E-5300**: 키워드 검색에서 관리 패널 **[!UICONTROL Orders]** 그리드에서 공백으로 구분되거나 쉼표로 구분된 여러 주문 번호를 검색하는 경우 일치하는 주문이 반환되지 않는 문제를 해결했습니다.
+1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: 키워드 검색에서 관리자 패널 주문 그리드에서 공백으로 구분되거나 쉼표로 구분된 여러 주문 번호를 검색하는 경우 일치하는 주문이 반환되지 않는 문제를 해결했습니다.
 1. **ACP2E-5354**: REST API를 통해 고객을 업데이트하면 회사 계정과 연결된 고객이 관리 **[!UICONTROL Customers]** 그리드에 여러 번 표시되는 문제가 해결되었습니다.
 1. **ACP2E-5208**: 변경 사항이 없는 경우에도 모든 Storefront 페이지 탐색에서 **[!UICONTROL Requisition List]** 섹션이 다시 로드되는 문제를 해결했습니다.
 
