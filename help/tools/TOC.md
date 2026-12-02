@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b5fcab2851e57e0b195514dd987e32b4f1f7a972
+source-git-commit: 53e6296c0925048f8dbdd394e7ffd436de7a84a3
 workflow-type: tm+mt
-source-wordcount: '11584'
+source-wordcount: '11650'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,10 @@ ht-degree: 0%
       - [ACP2E-4929: 제품 비교 페이지의 속성 레이블에 현재 보기 대신 다른 저장소 보기의 번역이 표시됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5094: MAGENTO_DC_* 환경 변수가 설정되면 페이지 로드 속도가 느려집니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221: 여러 스토어 및 고객 그룹이 있는 설치에서 빠른 주문을 활성화하면 카탈로그 제품 권한 인덱서 시간이 더 오래 걸립니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
+      - [ACP2E-5185: 범주 트리에서 범주를 이동하면 오류가 표시되거나 저장소에 많은 URL 재작성이 있는 경우 몇 분이 소요됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+      - [ACP2E-5146: 특정 웹 사이트로 제한된 관리자는 고객이 동일한 ID를 가지고 있을 때 고객을 삭제할 수 없습니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: 범주 권한이 활성화된 상태에서 로그인할 때 고객에게 오류가 발생합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248: **[!UICONTROL Edit Product Status]** 권한이 없는 관리자 사용자에게 PHP 8.5의 **[!UICONTROL Add Product]** 페이지에서 사용 중단 오류가 표시됩니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425: 고객이 동일한 주문에 대해 중복 주문 확인 이메일을 받습니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
