@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.85'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.85에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.85'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.85에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '347'
 ht-degree: 0%
 ---
 
@@ -56,6 +56,8 @@ ht-degree: 0%
 
 QPT v1.1.85에는 다음 패치가 포함됩니다.
 
+1. **[ACP2E-5354](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)**: REST API를 통해 고객을 업데이트하면 회사 계정과 연결된 고객이 관리 고객 그리드에 여러 번 표시되는 문제가 해결되었습니다.
+1. **ACP2E-5208**: 변경 사항이 없는 경우에도 모든 Storefront 페이지 탐색에서 **[!UICONTROL Requisition List]** 섹션이 다시 로드되는 문제를 해결했습니다.
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: 범주 조건이 있는 고정 금액 장바구니 가격 규칙이 규칙이 번들 상위 제품만 일치할 때 동적 가격 번들 제품의 모든 하위 항목에 할인을 잘못 적용한 문제를 해결했습니다.
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: **[!UICONTROL Compare Products]** 페이지의 특성 레이블에 현재 저장소 보기 대신 다른 저장소 보기의 번역이 표시되는 문제를 해결했습니다.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: 동시 `customerCart` GraphQL 쿼리 또는 `POST /V1/carts/mine` REST 요청이 아직 활성 카트가 없는 고객에 대해 중복 활성 카트를 만드는 문제를 해결했습니다.
