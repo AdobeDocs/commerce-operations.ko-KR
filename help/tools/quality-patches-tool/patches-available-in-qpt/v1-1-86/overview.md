@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.86'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.86에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.86'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.86에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a1a7812dc03a66d401e0fc23923bcf055cf70586
+source-git-commit: c5a467bfad3f5eb4e05cfbeb2a8f311e76675cca
 workflow-type: tm+mt
 source-wordcount: '655'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.86에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**: 범주 트리에서 범주를 이동하면 &quot;범주 이동 오류가 있습니다&quot;라는 오류가 표시되거나 저장소에 많은 URL 재작성 작업이 있을 때 완료되는 데 몇 분이 걸리는 문제가 해결되었습니다.
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: EAV 유형 및 특성 캐시가 비활성화될 때 특정 REST API 요청이 무한 루프를 입력하는 문제를 해결했습니다.
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**: **[!UICONTROL In-Store Delivery]**&#x200B;에서 다른 게재 메서드로 전환해도 장바구니에서 연결된 저장소 주소가 지워지지 않는 문제가 해결되었습니다.
-1. **ACP2E-5221**: 저장소 및 고객 그룹이 많은 설치에서 **[!UICONTROL Quick Order]**&#x200B;을(를) 사용하도록 설정할 때 **[!UICONTROL Catalog Product Permissions]** 인덱서가 훨씬 더 오래 걸리는 문제를 해결했습니다.
+1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**: 저장소 및 고객 그룹이 많은 설치에서 **[!UICONTROL Quick Order]**&#x200B;을(를) 사용하도록 설정할 때 **[!UICONTROL Catalog Product Permissions]** 인덱서가 훨씬 더 오래 걸리는 문제를 해결했습니다.
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: PHP 8.5에서 **[!UICONTROL Add Product]** 페이지를 열 때 **[!UICONTROL Edit Product Status]** 권한이 없는 관리자 사용자에게 *null as array offset* 사용 중단 오류가 표시되는 문제를 해결했습니다.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: 첫 번째 주문에서 배송 및 청구에 동일한 주소를 사용하는 새로 등록한 고객이 다음 체크아웃 중에 해당 주소가 두 번 표시되는 문제를 해결했습니다.
 1. **ACP2E-5254**: 고객이 캐시를 지울 때까지 목록을 열 때 구매요청 목록에 추가된 제품이 표시되지 않는 문제를 해결했습니다.
