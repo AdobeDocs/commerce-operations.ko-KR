@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: b5fcab2851e57e0b195514dd987e32b4f1f7a972
 workflow-type: tm+mt
-source-wordcount: '11555'
+source-wordcount: '11584'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,8 @@ ht-degree: 0%
       - [ACP2E-4741: 연결된 제품을 저장하면 사용자 지정 스톡으로 상점 첫 화면에서 다른 제품이 숨겨집니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208: 구매요청 목록 섹션이 변경 없이 모든 Storefront 페이지 탐색에 다시 로드됩니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
+      - [ACP2E-5354: 회사 계정 고객이 REST API 업데이트 후 관리자 고객 그리드에 여러 번 나타남](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088: 고객 세션이 만료되면 영구 장바구니가 지워집니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124: 검증 전략이 오류 발생 시 정지인 경우 검증 실패 후 검증 결과에 임포트 버튼이 사용가능](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456: PHP 8.4 및 8.5의 디자인 구성 페이지에서 전역 범위를 편집할 때 HTTP 500 오류 발생](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
