@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
-source-wordcount: '11666'
+source-wordcount: '11739'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,9 @@ ht-degree: 0%
   - [[!DNL Quality Patches Tool]: 품질 패치용 셀프서비스 도구](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
   - [[!DNL Quality Patches Tool]: 패치 검색](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko){target="_blank"}
   - [사용](quality-patches-tool/usage.md)
-  - [릴리스 정보](quality-patches-tool/release-notes.md)
+  - 품질 패치 도구 릴리스 노트 {#quality-patches-tool-release-notes}
+    - [품질 패치 도구 v1.1.0-1.1.X 릴리스 노트](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+    - [품질 패치 도구 v1.0.3-1.0.26 릴리스 노트](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   - 품질 패치 도구에서 사용할 수 있는 패치 {#patches-available-in-qpt}
     - [개요](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
     - v1.1.0 {#v1-1-0}
@@ -1114,6 +1116,9 @@ ht-degree: 0%
       - [ACP2E-4929: 제품 비교 페이지의 속성 레이블에 현재 보기 대신 다른 저장소 보기의 번역이 표시됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5295: 재고 인덱서 후 실행할 때 하위 프로세스 오류와 함께 병렬 제품 가격 리인덱싱이 실패합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057: GraphQL은 카탈로그 가격 범위가 웹 사이트로 설정된 경우 웹 사이트 가격 대신 글로벌 번들 옵션 가격을 반환합니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333: 총 주문 수 조건 및 알 수 없는 연산자로 고객 세그먼트를 새로 고치면 실패하고 알 수 없음 연산자 오류](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254: 구매요청 목록에 추가된 제품은 캐시가 지워질 때까지 고객이 목록을 열 때 나타나지 않습니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094: MAGENTO_DC_* 환경 변수가 설정되면 페이지 로드 속도가 느려집니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221: 여러 스토어 및 고객 그룹이 있는 설치에서 빠른 주문을 활성화하면 카탈로그 제품 권한 인덱서 시간이 더 오래 걸립니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
