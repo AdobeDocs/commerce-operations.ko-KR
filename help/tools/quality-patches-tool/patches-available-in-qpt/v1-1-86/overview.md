@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.86'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.86에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.86'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.86에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -46,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '660'
 ht-degree: 0%
 ---
 # 개요: [!DNL Quality Patches Tool]&#x200B;(QPT) v1.1.86
@@ -61,7 +59,7 @@ QPT v1.1.86에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)**: 관리자에서 주문을 만드는 동안 페이지를 새로 고치면 동일한 SKU가 여러 번 추가되는 문제가 해결되었습니다.
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**: 많은 권한이 있는 범주에 대한 **[!UICONTROL Category Permissions]**&#x200B;을(를) 보거나 편집하면 브라우저가 응답하지 않는 문제를 해결했습니다.
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**: 관리자에서 RMA를 보거나 저장하면 **[!UICONTROL Action Logs]** 보고서에 RMA 번호가 표시되지 않는 문제가 해결되었습니다.
-1. **ACP2E-5057**: **[!UICONTROL Catalog Price Scope]**&#x200B;이(가) **[!UICONTROL Website]**(으)로 설정된 경우 번들 제품에 대한 [!DNL GraphQL] 쿼리가 웹 사이트별 가격 대신 전역 번들 옵션 가격을 반환하는 문제를 해결했습니다.
+1. **[ACP2E-5057](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)**: **[!UICONTROL Catalog Price Scope]**&#x200B;이(가) **[!UICONTROL Website]**(으)로 설정된 경우 번들 제품에 대한 [!DNL GraphQL] 쿼리가 웹 사이트별 가격 대신 전역 번들 옵션 가격을 반환하는 문제를 해결했습니다.
 1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)**: `MAGENTO_DC_*` 환경 변수가 설정되어 있을 때 페이지 로드 속도가 현저히 느려지는 문제를 해결했습니다.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: 장바구니에 이미 사용 가능한 전체 수량이 포함되어 있을 때 재고 비가용성 메시지가 제품 페이지에 항상 표시되지 않는 문제를 해결했습니다.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: 범주 머천다이징 규칙이 AND 조건을 여러 값 중 하나와 일치하는 조건과 결합할 수 없는 문제를 해결했습니다.
@@ -79,9 +77,9 @@ QPT v1.1.86에는 다음 패치가 포함됩니다.
 1. **ACP2E-5268**: **[!UICONTROL Enable Frontend Resize]**&#x200B;이(가) **[!UICONTROL No]**(으)로 설정되어 있을 때 구성 가능한 제품을 만들지 못하는 문제가 해결되었습니다.
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: 범주 권한이 활성화된 상태에서 로그인할 때 고객이 오류가 발생하는 문제를 해결합니다.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: 제품 가져오기 처리에서 오류가 발생하는 문제를 해결했습니다. *경고: 제품 가져오기 작업이 많이 생성될 때 정의되지 않은 배열 키 &quot;apply_to&quot;*&#x200B;입니다.
-1. **ACP2E-5295**: 동일한 프로세스에서 **[!UICONTROL Inventory]** 인덱서 이후에 실행할 때 `Fail in child process` 오류와 함께 병렬 제품 가격 리인덱싱이 실패하는 문제를 해결했습니다.
+1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: 동일한 프로세스에서 **[!UICONTROL Inventory]** 인덱서 이후에 실행할 때 `Fail in child process` 오류와 함께 병렬 제품 가격 리인덱싱이 실패하는 문제를 해결했습니다.
 1. **ACP2E-5298**: 장바구니 가격 규칙에 대한 보기 전용 액세스 권한이 있는 관리자가 쿠폰 코드를 생성하거나 삭제할 수 있는 문제를 해결했습니다.
-1. **ACP2E-5333**: **[!UICONTROL is not]** 연산자를 사용하는 **[!UICONTROL Total Number of Orders]** 조건으로 고객 세그먼트를 새로 고치지 못하고 하나 이상의 값이 `Unknown operator specified` 오류로 인해 실패하는 문제를 해결했습니다.
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: *알 수 없는 연산자가 지정됨* 오류가 발생하여 **[!UICONTROL is not]** 연산자를 사용하는 **[!UICONTROL Total Number of Orders]** 조건으로 고객 세그먼트를 새로 고치지 못하는 문제를 해결했습니다.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: 고객이 동일한 주문에 대해 중복 주문 확인 이메일을 받는 문제를 해결합니다.
 
 왼쪽의 메뉴를 사용하여 특정 패치 페이지로 이동합니다.
