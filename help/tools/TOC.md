@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 53e6296c0925048f8dbdd394e7ffd436de7a84a3
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11650'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,7 @@ ht-degree: 0%
       - [ACP2E-4929: 제품 비교 페이지의 속성 레이블에 현재 보기 대신 다른 저장소 보기의 번역이 표시됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254: 구매요청 목록에 추가된 제품은 캐시가 지워질 때까지 고객이 목록을 열 때 나타나지 않습니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094: MAGENTO_DC_* 환경 변수가 설정되면 페이지 로드 속도가 느려집니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221: 여러 스토어 및 고객 그룹이 있는 설치에서 빠른 주문을 활성화하면 카탈로그 제품 권한 인덱서 시간이 더 오래 걸립니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
       - [ACP2E-5185: 범주 트리에서 범주를 이동하면 오류가 표시되거나 저장소에 많은 URL 재작성이 있는 경우 몇 분이 소요됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
