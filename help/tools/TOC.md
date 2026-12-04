@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
-source-wordcount: '11756'
+source-wordcount: '11770'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,7 @@ ht-degree: 0%
       - [ACP2E-4929: 제품 비교 페이지의 속성 레이블에 현재 보기 대신 다른 저장소 보기의 번역이 표시됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5268: 프론트엔드 크기 조정 활성화가 아니오로 설정된 경우 구성 가능한 제품 만들기가 실패합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
       - [ACP2E-5298: 장바구니 가격 규칙에 대한 보기 전용 액세스 권한이 있는 관리자 사용자가 쿠폰 코드를 생성하거나 삭제합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
       - [ACP2E-5295: 재고 인덱서 후 실행할 때 하위 프로세스 오류와 함께 병렬 제품 가격 리인덱싱이 실패합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
       - [ACP2E-5057: GraphQL은 카탈로그 가격 범위가 웹 사이트로 설정된 경우 웹 사이트 가격 대신 글로벌 번들 옵션 가격을 반환합니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)

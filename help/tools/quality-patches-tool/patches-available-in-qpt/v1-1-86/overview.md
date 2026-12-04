@@ -44,7 +44,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
 source-wordcount: '660'
 ht-degree: 0%
@@ -54,7 +54,6 @@ ht-degree: 0%
 이 하위 섹션에서는 [!DNL Quality Patches Tool]&#x200B;(QPT) v1.1.86에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 
 QPT v1.1.86에는 다음 패치가 포함됩니다.
-
 
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)**: 관리자에서 주문을 만드는 동안 페이지를 새로 고치면 동일한 SKU가 여러 번 추가되는 문제가 해결되었습니다.
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**: 많은 권한이 있는 범주에 대한 **[!UICONTROL Category Permissions]**&#x200B;을(를) 보거나 편집하면 브라우저가 응답하지 않는 문제를 해결했습니다.
@@ -74,7 +73,7 @@ QPT v1.1.86에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**: 저장소 및 고객 그룹이 많은 설치에서 **[!UICONTROL Quick Order]**&#x200B;을(를) 사용하도록 설정할 때 **[!UICONTROL Catalog Product Permissions]** 인덱서가 훨씬 더 오래 걸리는 문제를 해결했습니다.
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: PHP 8.5에서 **[!UICONTROL Add Product]** 페이지를 열 때 **[!UICONTROL Edit Product Status]** 권한이 없는 관리자 사용자에게 *null as array offset* 사용 중단 오류가 표시되는 문제를 해결했습니다.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: 첫 번째 주문에서 배송 및 청구에 동일한 주소를 사용하는 새로 등록한 고객이 다음 체크아웃 중에 해당 주소가 두 번 표시되는 문제를 해결했습니다.
-1. **ACP2E-5268**: **[!UICONTROL Enable Frontend Resize]**&#x200B;이(가) **[!UICONTROL No]**(으)로 설정되어 있을 때 구성 가능한 제품을 만들지 못하는 문제가 해결되었습니다.
+1. **[ACP2E-5268](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)**: **[!UICONTROL Enable Frontend Resize]**&#x200B;이(가) **[!UICONTROL No]**(으)로 설정되어 있을 때 구성 가능한 제품을 만들지 못하는 문제가 해결되었습니다.
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: 범주 권한이 활성화된 상태에서 로그인할 때 고객이 오류가 발생하는 문제를 해결합니다.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: 제품 가져오기 처리에서 오류가 발생하는 문제를 해결했습니다. *경고: 제품 가져오기 작업이 많이 생성될 때 정의되지 않은 배열 키 &quot;apply_to&quot;*&#x200B;입니다.
 1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: 동일한 프로세스에서 **[!UICONTROL Inventory]** 인덱서 이후에 실행할 때 `Fail in child process` 오류와 함께 병렬 제품 가격 리인덱싱이 실패하는 문제를 해결했습니다.
