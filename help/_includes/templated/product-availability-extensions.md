@@ -109,7 +109,7 @@ ht-degree: 19%
           <td>지원되지 않음</td>
           <td>
               <a href="https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/prerequisites">작성기</a><br/>
-              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/release-notes">릴리스 정보</a><br/>
+              <a href="https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/release-notes">릴리스 정보</a><br/>
           </td>
       </tr>
       <tr>
