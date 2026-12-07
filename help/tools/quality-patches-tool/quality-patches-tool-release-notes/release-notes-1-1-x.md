@@ -18,12 +18,12 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 2535eb43ef1af3084472b776ca3c74fd70afa158
+source-git-commit: a570c80f48f0c86f67ab87c40a08538cf0773f20
 workflow-type: tm+mt
-source-wordcount: '30078'
+source-wordcount: '30084'
 ht-degree: 0%
 ---
-# 릴리스 정보
+# 품질 패치 도구 v1.1.0-1.1.X 릴리스 노트
 
 [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches)은(는) Adobe 및 Magento Open Source 커뮤니티에서 개발한 개별 패치를 제공합니다. 설치된 Adobe Commerce 버전에 사용할 수 있는 모든 개별 패치에 대한 일반 정보를 적용, 되돌리기 및 볼 수 있습니다. 패치를 개발한 사용자와 관계없이 Adobe Commerce 및 Magento Open Source 프로젝트에 패치를 적용할 수 있습니다. 예를 들어 커뮤니티에서 개발한 패치를 Adobe Commerce 프로젝트에 적용할 수 있습니다.
 
