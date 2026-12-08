@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool] 문제 해결
@@ -216,6 +216,24 @@ Failed to forward-apply prerequisite 247p9-2026-04-001-EE when preparing dry-run
 - 결과를 관련 보안 패치 릴리스 정보와 비교합니다.
 - 검사된 코드베이스가 보고할 배포된 환경과 일치하는지 확인합니다.
 - 알 수 없는 상태가 교정 계획을 차단하는 경우 Adobe Commerce 지원 센터에 문의하십시오.
+
+### 알 수 없는 CVE 상태 {#unknown-cve-status}
+
+`vulnerability_status`의 CVE(Common Vulnerabilities and Exposes) 항목이 `UNKNOWN` 상태일 경우 [!DNL CVT]에서 해당 CVE로부터 설치가 보호되고 있는지 확인할 수 없습니다. 이 상태는 패치가 누락되었거나 설치가 보호되고 있는지 확인하지 않습니다.
+
+`UNKNOWN` CVE 상태는 `unknown_patches` 아래에 나열된, 도구가 분류할 수 없는 관련 패치로 인해 발생할 수 있습니다. 사용자 지정된 코드로 인해 패치 감지 검사가 예상 코드와 일치하지 않을 수 있습니다.
+
+조사하려면:
+
+1. `unknown_patches`을(를) 검토하고 패치 레지스트리를 사용하여 CVE와 관련된 패치를 식별하십시오.
+1. 코드 차이점을 조사하기 전에 레지스트리 또는 패치 차이 액세스 문제에 대해 `warnings`을(를) 확인하십시오.
+1. 알 수 없는 패치에 대해 `var/log/patch_status.log`에서 정방향 및 역방향 드라이 실행 결과를 검토합니다.
+1. 검사된 코드 베이스의 사용자 지정과 일치하지 않는 파일 및 코드 섹션을 비교합니다.
+1. 감지 문제를 해결하고 CVE 상태를 검토한 후 보고서를 다시 실행하십시오.
+
+패치 감지 경고 및 치료는 누락되었거나 알 수 없는 패치 및 패치 차이 액세스에 대한 이전 섹션을 참조하십시오. 상태가 `UNKNOWN`으로 남아 있는 경우 [도움말 받기](#getting-help)에 나열된 세부 정보를 사용하여 Adobe Commerce 지원 센터에 문의하십시오.
+
+알 수 없는 CVE 상태가 보고서의 모든 패치와 관련이 있다고 가정하지 마십시오. 매핑된 CVE가 없는 패치는 `missing_patches`에 표시되더라도 `UNKNOWN` CVE 상태를 생성할 수 없습니다.
 
 ### 출력이 생성되지 않음
 

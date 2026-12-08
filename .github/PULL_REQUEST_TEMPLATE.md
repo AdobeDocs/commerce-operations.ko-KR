@@ -1,13 +1,14 @@
 ---
-source-git-commit: 39c305ce08f4ce643f9cd54b0c59fe0ab022a143
+source-git-commit: fb7ffe67dc317e4ec1fb4f6c5b371610461722aa
 workflow-type: tm+mt
-source-wordcount: '21'
-ht-degree: 9%
-
+source-wordcount: '24'
+ht-degree: 8%
 ---
 ## 이 가져오기 요청의 목적
 
 이 가져오기 요청(PR) ...
+
+**연계된 JIRA 티켓:**
 
 ## 영향을 받는 페이지
 
