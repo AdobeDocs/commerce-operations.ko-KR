@@ -99,7 +99,7 @@ Adobe Commerce 2.4.6의 경우 [보안 패치 업그레이드 지침](../upgrade
 1. **자격 확인** 릴리스 라인이 보안 전용 전환 기간 내에 있는지 확인합니다.
 1. **보안 게시판 및 설치 지침을 검토하십시오.** 영향을 받는 취약성, 구성 요소 및 패치 사전 요구 사항을 식별합니다.
 1. **기준 버전을 확인합니다.** 격리된 보안 패치는 해당 릴리스 라인의 최신 보안 패치 릴리스(최신 `-p` 버전)에 대해서만 테스트됩니다. 격리된 패치를 적용하기 전에 해당 기준으로 업그레이드하십시오.
-1. **설치된 수정 사항을 확인하십시오.** [Commerce 버전 도구](../tools/commerce-version-tool/intro.md)를 사용하여 설치되거나 누락된 패치를 식별하십시오. 또한 클라우드 고객은 이미 포함되어 있을 수 있는 수정 사항을 수동으로 적용하기 전에 설치된 [Commerce 버전용 클라우드 패치](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)를 검토해야 합니다.
+1. **설치된 수정 사항을 확인하십시오.** [Commerce 버전 도구](../tools/commerce-version-tool/intro.md)를 사용하여 설치되거나 누락된 패치를 식별하십시오. 또한 클라우드 고객은 이미 포함되어 있을 수 있는 수정 사항을 수동으로 적용하기 전에 설치된 [Commerce 버전용 클라우드 패치](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)를 검토해야 합니다.
 1. **적용 가능한 누락된 패치를 모두 순서대로 적용합니다.** 설치 지침에 따라 설치된 구성 요소 버전과 일치하는 파일을 사용하십시오. 최신 격리된 패치만 적용하면 이전 수정 사항이 포함되지 않습니다.
 1. **유효성 검사 및 배포.** 스테이징에서 테스트하고, 일반적인 변경 프로세스를 통해 배포하고, 결과 패치 상태를 확인합니다.
 
