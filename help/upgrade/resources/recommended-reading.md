@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '443'
 ht-degree: 2%
 ---
 # 업그레이드 계획에 대한 권장 읽기
@@ -31,7 +31,7 @@ ht-degree: 2%
             <li><a href="https://blog.adobe.com/">Adobe 블로그</a></li>
             <li><a href="https://blog.adobe.com/">Adobe Developers 블로그</a></li>
             <li><a href="https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/overview">Adobe 도움말 센터</a></li>
-            <li><a href="https://helpx.adobe.com/kr/security/security-bulletin.html">Adobe 보안 공지</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Adobe 보안 공지</a></li>
             <li><a href="https://developer.adobe.com/commerce/">Adobe Developer 사이트의 Adobe Commerce</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html?lang=ko">Adobe Commerce on cloud 또는 온프레미스 릴리스 노트</a></li>
             <li><a href="https://solutionpartners.adobe.com/solution-partners.html">솔루션 파트너 포털</a></li>

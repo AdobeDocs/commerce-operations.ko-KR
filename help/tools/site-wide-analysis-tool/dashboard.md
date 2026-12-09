@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '867'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # [!UICONTROL Dashboard]
@@ -32,7 +32,7 @@ ht-degree: 0%
 [!UICONTROL Upgrade Compatibility Tool]을(를) 사용하면 사용자 지정된 기능에 대한 핵심 코드가 변경된 시기를 식별할 수 있습니다.
 
 * **[!UICONTROL Security Center Widget]**: 사이트에 대한 보안 인사이트를 표시합니다.
-표시되는 보안 정보에는 [기술 [!DNL Stack] 최상의 보안 권장 사항을 준수하는 버전 [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=ko), [Adobe Security Bulletin](https://helpx.adobe.com/kr/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=ko), and [[!DNL Site-Wide Analysis Tool] 보안 권장 사항](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=ko)이 포함됩니다.<br>
+표시되는 보안 정보에는 [기술 [!DNL Stack] 최상의 보안 권장 사항을 준수하는 버전 [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=ko), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=ko), and [[!DNL Site-Wide Analysis Tool] 보안 권장 사항](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=ko)이 포함됩니다.<br>
 [[!UICONTROL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=ko)은(는) 보안 위험이 있는지 Adobe Commerce 사이트를 모니터링합니다. 가맹점의 악성코드를 선제적이고 효율적으로 탐지해 보안 위험, 악성코드, 위협 등이 있으면 가맹점에 알리고, Adobe Commerce 패치와 업데이트 누락 등을 파악할 수 있다.
 
 * **[!UICONTROL Extensions]**: 현재 Adobe Commerce 인스턴스에 설치된 확장을 표시합니다. [Adobe Commerce 마켓플레이스](https://commercemarketplace.adobe.com//extensions.html) 정보가 제공됩니다(사용 가능한 경우). 여기에 나열된 확장에 대해 사용할 수 있습니다.
