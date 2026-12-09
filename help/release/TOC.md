@@ -4,10 +4,10 @@ user-guide-description: Adobe Commerce 패치 및 서비스에 대한 모든 릴
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # 릴리스 정보 {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - 계획 및 정책 {#planning}
   - [라이프사이클 정책](lifecycle-policy.md)
   - [Commerce 환경을 보호하기 위해 필요한 작업 및 기한](security-enforcement-policy.md)
-  - [월별 보안 격리 패치 정책](monthly-isolated-security-patches.md)
+  - [보안 패치 정책](security-patching-policy.md)
   - [버전 관리 정책](versioning-policy.md)
   - [릴리스 일정](schedule.md)
 - [버전별 기능](features.md)
@@ -64,4 +64,4 @@ ht-degree: 30%
   - [Adobe Commerce](packages/adobe-commerce.md)
   - [Magento Open Source](packages/magento-open-source.md)
 - [설명서 업데이트 정보](documentation-updates.md)
-- [운영 안내서로 돌아가기](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=ko)
+- [운영 안내서로 돌아가기](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
