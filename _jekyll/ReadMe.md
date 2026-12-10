@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # 개요
 
 이 프로젝트는 Rake 작업을 사용하여 설명서 워크플로의 일부를 자동화합니다. 대부분의 작업은 ExL Commerce 문서 리포지토리에서 공유되며 [`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks) gem에서 가져옵니다. 아래의 몇 가지 작업은 이 저장소에만 해당됩니다.
@@ -101,6 +89,34 @@ bundle exec rake whatsnew_feedback
 입력이 이미 있어야 합니다. `bundle exec rake whatsnew_consolidated`을(를) 새로 고치려면 별도로 실행하십시오. 피드백 작업은 원격 콘텐츠를 가져오거나 프로젝트 구성을 읽거나 입력을 다시 생성하지 않습니다.
 
 누락되었거나 형식이 잘못된 입력이 필터링된 기존 포함을 바꾸지 않고 작업에 실패합니다. 입력 파일은 수정되지 않으며 필터링된 출력은 자동으로 게시됩니다.
+
+### `check_product_availability_versions`
+
+[`_data/product-availability.yml`](_data/product-availability.yml)의 확장 및 서비스 버전과 연결된 릴리스 정보를 확인합니다. 이 작업을 사용하여 제품 가용성 데이터를 새로 고치고 수동 검토가 필요한 항목을 식별합니다.
+
+각 제품의 지원 행에 `(latest)`(으)로 표시된 버전만 업데이트됩니다. 다른 모든 지원 행의 버전은 변경되지 않습니다.
+
+**사용량:**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+이 작업에는 인수가 필요하지 않으며 연결된 릴리스 정보에 대한 네트워크 액세스가 필요합니다. `docs.Release Notes` URL과 `core` 값에 `latest`이(가) 포함된 지원 행을 사용하여 `extensions` 및 `services`의 각 항목을 확인합니다.
+
+현재 버전에는 `1.2` 또는 `1.2.3`과(와) 같이 두 부분 또는 세 부분 버전 번호만 포함되어야 합니다. 작업이 조각 없이 `.md` 접미사를 사용하여 릴리스 정보 URL을 요청합니다. 첫 번째 머리글을 건너뛰면 알파 또는 베타 마커가 포함되지 않은 머리글에서 첫 번째 버전 번호를 사용합니다.
+
+> **참고:** 새 확장 또는 서비스를 추가할 때 페이지 제목 뒤에 있는 머리글에 최신 버전 번호를 포함하는 페이지로 `docs.Release Notes`을(를) 설정합니다. 지원되는 제목 예에는 `## Version 1.2.3`, `## Live Search 4.7.2` 및 `### 2.15.0`이(가) 있습니다. 작업에서는 버전 머리글이 최신 순서로 표시됩니다. 본문 또는 표에서만 버전 번호를 검색할 수 없습니다. 예를 들어 [`_data/product-availability.yml`](_data/product-availability.yml)의 기존 확장 및 서비스 항목과 연결된 릴리스 정보를 확인합니다.
+
+**출력:**
+
+- 검색된 버전이 다를 경우 각 제품의 `(latest)` 지원 행 바로 뒤에 `version`을(를) 업데이트합니다. 이는 최신 버전 비교가 아니라 차이점 확인입니다.
+- 데이터 파일에서 다른 지원 행, 주석 및 서식을 유지합니다.
+- `tmp/product-availability-report.md`을(를) 쓰고 버전 변경 사항과 수동 검토가 필요한 항목을 포함하여 콘솔에 보고서를 인쇄합니다.
+
+릴리스 노트 URL 누락, 사용할 수 없는 현재 버전, 가져오기 실패 및 감지 가능한 버전이 없는 릴리스 노트는 영향을 받는 항목을 변경하지 않고 보고서에 표시됩니다. 이러한 항목은 작업에 실패하지 않으므로 명령이 성공해도 보고서를 검토합니다.
+
+작업에서는 YAML 데이터와 보고서만 업데이트합니다. 제품 가용성은 다음과 같이 재생성되지 않습니다.
 
 ### `get_released_versions`
 

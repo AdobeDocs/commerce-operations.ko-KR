@@ -3,7 +3,7 @@ title: 소프트웨어 수명 주기 정책
 description: Adobe Commerce 표준 지원, 확장 지원 및 각 릴리스 라인의 지원 종료 날짜가 포함된 보안 전용 전환 기간에 대해 알아봅니다.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-09-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,7 +15,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 0%
