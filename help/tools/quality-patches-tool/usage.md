@@ -35,12 +35,12 @@ QPT는 지속적인 유지 관리가 아닌 타깃팅된 문제 해결을 위한
 
 QPT는 Adobe Commerce 업그레이드, 보안 업데이트 절차 또는 사용자 정의 개발을 대체하지 않습니다.
 
-[기술 비디오](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html)를 시청하여 품질 패치 도구 사용 방법을 알아보십시오.
+[기술 비디오](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=ko)를 시청하여 품질 패치 도구 사용 방법을 알아보십시오.
 
 >[!INFO]
 >
 >Adobe Commerce 프로젝트에 패치를 적용하는 방법에 대한 지침은 [개별 패치 적용](#apply-individual-patches)을 참조하십시오.
->릴리스된 패치 및 지원되는 Adobe Commerce 버전을 보려면 [[!DNL Quality Patches Tool]: 패치 검색](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)을 참조하십시오.
+>릴리스된 패치 및 지원되는 Adobe Commerce 버전을 보려면 [[!DNL Quality Patches Tool]: 패치 검색](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko)을 참조하십시오.
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Adobe Commerce 2.3.5.
 
 | 유형 | 설명 |
 |--- |--- |
-| 선택 사항 | [!DNL Quality Patches Tool] 및 [Commerce on Cloud Infrastructure Guide > 패치 적용](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) 패키지의 모든 패치는 Adobe Commerce 설치에 선택 사항입니다. |
+| 선택 사항 | [!DNL Quality Patches Tool] 및 [Commerce on Cloud Infrastructure Guide > 패치 적용](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=ko) 패키지의 모든 패치는 Adobe Commerce 설치에 선택 사항입니다. |
 | 더 이상 사용되지 않음 | 더 이상 사용하지 않는 것이 좋으며 일반적으로 대체 패치로 대체되었습니다. 패치를 적용한 경우에는 되돌리는 것이 좋습니다. 패치가 복구되면 상태 테이블에서 제거됩니다. |
 
 ### 패치 상태
@@ -112,7 +112,7 @@ Adobe Commerce 2.3.5.
 
 >[!WARNING]
 >
->프로덕션에 배포하기 전에 개발 또는 스테이징 환경에서 패치를 테스트하십시오. 패치를 적용하기 전에 백업을 만듭니다. [파일 시스템, 미디어 및 데이터베이스 백업 및 롤백](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)을 참조하십시오.
+>프로덕션에 배포하기 전에 개발 또는 스테이징 환경에서 패치를 테스트하십시오. 패치를 적용하기 전에 백업을 만듭니다. [파일 시스템, 미디어 및 데이터베이스 백업 및 롤백](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=ko)을 참조하십시오.
 
 패치를 적용하기 전에 패치 설명을 검토하여 문제가 환경에 영향을 미치는지 확인합니다.
 
@@ -142,7 +142,7 @@ Adobe Commerce 2.3.5.
 
 >[!WARNING]
 >
->프로덕션에 배포하기 전에 개발 또는 스테이징 환경에서 패치 전환을 테스트하십시오. 패치를 되돌리기 전에 백업을 만듭니다. [파일 시스템, 미디어 및 데이터베이스 백업 및 롤백](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)을 참조하십시오.
+>프로덕션에 배포하기 전에 개발 또는 스테이징 환경에서 패치 전환을 테스트하십시오. 패치를 되돌리기 전에 백업을 만듭니다. [파일 시스템, 미디어 및 데이터베이스 백업 및 롤백](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=ko)을 참조하십시오.
 
 단일 패치를 되돌리려면 다음 명령을 실행합니다. 여기서 `ACP2E-XXXX`은(는) 상태 표에 지정된 패치 ID입니다.
 

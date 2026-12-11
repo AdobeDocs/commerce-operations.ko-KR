@@ -52,4 +52,4 @@ QPT 패치는 품질 문제를 해결하며 필수 보안 업데이트를 대체
 * 품질 패치 도구 릴리스 노트 {#quality-patches-tool-release-notes}
   * [품질 패치 도구 v1.0.3-1.0.26 릴리스 노트](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [품질 패치 도구 v1.1.0-1.1.X 릴리스 노트](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool]: 패치 검색](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool]: 패치 검색](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko)
