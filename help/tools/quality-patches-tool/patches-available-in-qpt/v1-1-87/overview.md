@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ab5b4e397517f00795f2b26bbc8b53c7ddf33d7c
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -71,7 +71,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **ACP2E-5252**: 특정 스토어 보기에 대한 제품을 제한된 권한이 있는 관리 사용자로 저장하면 해당 상태가 전역 범위에 구성되어 있고 변경되지 않았더라도 제품을 비활성화할 수 있는 문제를 해결했습니다.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: 특히 큰 제품 카탈로그 또는 많은 공유 카탈로그 할당이 있는 스토어에서 공유 카탈로그를 사용하는 고객의 장바구니에 제품 추가가 느려지는 문제를 해결했습니다.
 1. **ACP2E-5278**: [!DNL Advanced Reporting]에 대한 대용량 데이터 세트를 내보내지 못하는 문제를 해결했습니다.
-1. **ACP2E-5305**: 세율을 만들거나 편집할 때 PHP 8.5 사용 중단 오류가 표시되는 문제를 수정합니다.
+1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: 세율을 만들거나 편집할 때 PHP 8.5 사용 중단 오류가 표시되는 문제를 수정합니다.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: API를 통한 부분 고객 계정 업데이트가 고객 특성을 기본값으로 재설정하는 문제를 해결했습니다. 해당 특성이 요청에 포함되지 않은 경우에도 마찬가지입니다.
 1. **ACP2E-5346**: 업데이트에서 계정 필드만 변경하는 경우에도 고객의 저장된 주소 수가 증가하여 `updateCustomerV2` GraphQL 돌연변이가 응답하는 데 시간이 더 오래 걸리는 문제를 해결했습니다.
 1. **ACP2E-5367**: 고객 세그먼트와 일치하는 게스트 방문자로 인해 불필요한 **[!UICONTROL Full Page Cache]** 단편화가 발생하는 문제를 해결했습니다.
