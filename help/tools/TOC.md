@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 27b71f5beee6d93623d84de57c18c644da089ebd
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
-source-wordcount: '11786'
+source-wordcount: '11814'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050: 관리자에서 RMA를 보거나 저장하면 작업 로그 보고서에 RMA 번호가 표시되지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5305: 세율 생성 또는 편집 시 PHP 8.5 사용 중단 오류](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
+      - [ACP2E-5257: 큰 제품 카탈로그가 있는 스토어의 공유 카탈로그가 있는 장바구니에 추가 속도가 느림](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320: API를 통한 부분 고객 업데이트는 속성을 기본값으로 재설정합니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
   - [품질 패치 도구로 Adobe Commerce 패치 문제 확인](quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)
 - 명령줄 도구 참조 {#cli-reference}
