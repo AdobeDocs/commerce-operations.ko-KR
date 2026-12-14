@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11814'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,11 @@ ht-degree: 0%
       - [ACP2E-5050: 관리자에서 RMA를 보거나 저장하면 작업 로그 보고서에 RMA 번호가 표시되지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367: 고객 세그먼트와 일치하는 게스트 방문자에 대한 전체 페이지 캐시 조각화](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
+      - [ACP2E-5346: UpdateCustomerV2 돌연변이 응답 시간이 고객 주소 수로 증가](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457: 동시 주문 처리 중 재고 관리가 비활성화되어 체크아웃이 실패합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
+      - [ACP2E-5379: 변수가 있는 이메일 템플릿을 미리 볼 때 오류 발생](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
+      - [ACP2E-5510: 인덱서가 변경 로그 테이블 오류가 발생하여 예약별 업데이트로 전환할 수 없습니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305: 세율 생성 또는 편집 시 PHP 8.5 사용 중단 오류](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
       - [ACP2E-5257: 큰 제품 카탈로그가 있는 스토어의 공유 카탈로그가 있는 장바구니에 추가 속도가 느림](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320: API를 통한 부분 고객 업데이트는 속성을 기본값으로 재설정합니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
