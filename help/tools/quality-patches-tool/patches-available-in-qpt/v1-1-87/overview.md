@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
+source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -88,7 +88,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: 필요한 변경 로그 테이블이 누락되었다는 오류와 함께 인덱서를 **[!UICONTROL Update on Save]**&#x200B;에서 **[!UICONTROL Update by Schedule]**(으)로 전환하지 못하는 문제를 해결했습니다.
 1. **ACP2E-5522**: `X-Adobe-Company` 헤더가 요청에 포함된 경우 `updateCustomerV2` GraphQL 돌연변이가 기본이 아닌 웹 사이트에서 고객에 대한 고객 사용자 지정 특성 값을 저장하지 않는 문제를 해결합니다.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: 고객 세그먼트가 많은 스토어와 고객 세그먼트를 기반으로 한 장바구니 가격 규칙 할인이 느리게 반응하는 GraphQL 장바구니 작업이 발생하는 문제를 해결했습니다. 또한 자격 있는 제품을 장바구니에 추가하거나 장바구니에서 제거할 때 업데이트되지 않습니다.
-1. **ACP2E-3493**: `persistent_clear_expired` cron 작업이 실행될 때 만료된 영구 따옴표가 지워지지 않는 문제를 해결했습니다.
+1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: `persistent_clear_expired` cron 작업이 실행될 때 만료된 영구 따옴표가 지워지지 않는 문제를 해결했습니다.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: 스토어 보기에 대해 제품 특성이 명시적으로 비어 있을 때 카탈로그 가격 규칙이 제품 가격을 0으로 줄이는 문제를 해결했습니다.
 1. **ACP2E-5550**: 규칙의 우선 순위가 같을 때 구성 가능한 제품 변형이 일치하는 모든 카탈로그 가격 규칙 할인을 받지 못하는 문제를 해결했습니다.
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**: 주문 배치 중에 오류가 발생할 때 일부 인벤토리 예약이 지워지지 않는 문제를 해결합니다.
