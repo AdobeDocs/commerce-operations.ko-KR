@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # 안내서 개요
@@ -36,6 +36,8 @@ ht-degree: 0%
 - [!DNL Upgrade Compatibility Tool]을(를) [[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md)과(와) 통합하는 중입니다.
 - [Magento PHPStorm 플러그인](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md) 내의 실행 구성입니다.
 
+PaaS(Adobe Commerce on cloud infrastructure)의 AI 기반 업그레이드의 경우 현재 Beta에서 사용 가능한 [Commerce 업그레이드 도구 키트](../commerce-upgrade-toolkit/overview.md)를 사용하십시오. 이 툴킷은 [!DNL Upgrade Compatibility Tool]&#x200B;(UCT) 결과를 사용하여 업그레이드 평가, 계획 및 개발자가 승인한 변경 사항을 지원합니다. 그것은 UCT를 대체하기보다는 보완합니다.
+
 ## 워크플로
 
 다음 다이어그램은 [!DNL Upgrade Compatibility Tool]을(를) 실행할 때 가능한 워크플로를 보여 줍니다.
@@ -46,7 +48,7 @@ ht-degree: 0%
 
 [!DNL Upgrade Compatibility Tool]에 대해 알아보려면 이 비디오를 시청하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/344386?captions=kor&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/341245?quality=12)
 
 ## [!DNL Upgrade Compatibility Tool]을(를) 개선하는 데 도움
 
