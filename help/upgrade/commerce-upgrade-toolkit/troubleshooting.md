@@ -109,4 +109,4 @@ Docker 컨테이너 내에서는 호스트 컴퓨터에 설치된 도구를 사�
 
 [toolkit 저장소](https://github.com/adobe/commerce-upgrade-toolkit/issues)에서 재현할 수 있고 민감하지 않은 도구 키트 문제를 보고합니다. 툴킷 버전, 코딩 에이전트, 개발 셸 내부의 운영 체제, 런타임 버전 및 실패한 단계에 대한 정리된 설명을 포함합니다.
 
-고객 소스, 원시 캡처, 비밀 또는 기밀 구성을 첨부하지 마십시오. 의심되는 취약성에 대해 [Adobe의 보안 보고 채널](https://helpx.adobe.com/security/alertus.html)을 사용하십시오.
+고객 소스, 원시 캡처, 비밀 또는 기밀 구성을 첨부하지 마십시오. 의심되는 취약성에 대해 [Adobe의 보안 보고 채널](https://helpx.adobe.com/kr/security/alertus.html)을 사용하십시오.

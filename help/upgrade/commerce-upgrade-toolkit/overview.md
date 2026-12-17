@@ -97,4 +97,4 @@ Toolkit Setup은 UCT를 설치하지 않습니다. 평가를 실행할 때 UCT�
 - [Toolkit 설정 안내서](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [툴킷 문제 보고](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-공개 문제에 고객 코드, 자격 증명, 개인 데이터 또는 기밀 자료를 포함하지 마십시오. [Adobe의 보안 보고 채널](https://helpx.adobe.com/security/alertus.html)을 통해 의심되는 취약성을 보고합니다.
+공개 문제에 고객 코드, 자격 증명, 개인 데이터 또는 기밀 자료를 포함하지 마십시오. [Adobe의 보안 보고 채널](https://helpx.adobe.com/kr/security/alertus.html)을 통해 의심되는 취약성을 보고합니다.
