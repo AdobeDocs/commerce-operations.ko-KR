@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
+source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -77,7 +77,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: API를 통한 부분 고객 계정 업데이트가 고객 특성을 기본값으로 재설정하는 문제를 해결했습니다. 해당 특성이 요청에 포함되지 않은 경우에도 마찬가지입니다.
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: 고객 세그먼트와 일치하는 게스트 방문자로 인해 불필요한 전체 페이지 캐시 조각화가 발생하는 문제를 해결했습니다.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: 변수가 있는 전자 메일 템플릿을 미리 보면 오류가 발생하는 문제를 해결했습니다.
-1. **ACP2E-5390**: URL 키 변경 후 오래된 저장소 보기 URL 경로, URL 키를 **[!UICONTROL Use Default Value]**(으)로 재설정할 때 잘못된 URL 경로 업데이트, 많은 URL 재쓰기가 있는 저장소에서 범주를 이동할 때 오류, 이동된 범주 및 해당 하위 범주에 대한 URL 경로 재계산 누락 등 범주 URL 관리와 관련된 문제가 수정되었습니다.
+1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: URL 키 변경 후 오래된 저장소 보기 URL 경로, URL 키를 **[!UICONTROL Use Default Value]**(으)로 재설정할 때 잘못된 URL 경로 업데이트, 많은 URL 재쓰기가 있는 저장소에서 범주를 이동할 때 오류, 이동된 범주 및 해당 하위 범주에 대한 URL 경로 재계산 누락 등 범주 URL 관리와 관련된 문제가 수정되었습니다.
 1. **ACP2E-5326**: 하위 범주에 자체 URL 키 재정의가 없는 한 상위 범주의 URL 키를 저장소 보기의 기본값으로 되돌리면 모든 저장소 보기에 사용되는 값과 일치하는 경우에도 하위 범주 URL 경로가 재정의되는 문제를 해결합니다.
 1. **ACP2E-5411**: 회사 사용자의 계정 정보를 저장할 때 활성 액세스 토큰이 예기치 않게 취소되는 문제를 해결합니다.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]** 및 **[!UICONTROL Display Shipping Amount]**&#x200B;이(가) 모두 `Including Tax`(으)로 설정되어 있을 때 GraphQL 제품 가격이 세금 없이 반환되는 문제를 해결했습니다.
