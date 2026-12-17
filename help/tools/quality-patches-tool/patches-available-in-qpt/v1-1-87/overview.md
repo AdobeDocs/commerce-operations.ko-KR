@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3fde5388343e3a693a6ec807b11f7522e04ebd33
+source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -92,7 +92,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **ACP2E-3493**: `persistent_clear_expired` cron 작업이 실행될 때 만료된 영구 따옴표가 지워지지 않는 문제를 해결했습니다.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: 스토어 보기에 대해 제품 특성이 명시적으로 비어 있을 때 카탈로그 가격 규칙이 제품 가격을 0으로 줄이는 문제를 해결했습니다.
 1. **ACP2E-5550**: 규칙의 우선 순위가 같을 때 구성 가능한 제품 변형이 일치하는 모든 카탈로그 가격 규칙 할인을 받지 못하는 문제를 해결했습니다.
-1. **ACP2E-5240**: 주문 배치 중에 오류가 발생할 때 일부 인벤토리 예약이 지워지지 않는 문제를 해결합니다.
+1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**: 주문 배치 중에 오류가 발생할 때 일부 인벤토리 예약이 지워지지 않는 문제를 해결합니다.
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**: 현재 웹 사이트에 할당되지 않은 제품을 장바구니에 추가하고 구매할 수 있는 문제를 해결했습니다.
 
 왼쪽의 메뉴를 사용하여 특정 패치 페이지로 이동합니다.
