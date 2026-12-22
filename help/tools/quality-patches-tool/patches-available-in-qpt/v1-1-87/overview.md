@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
 workflow-type: tm+mt
 source-wordcount: '758'
 ht-degree: 0%
@@ -67,10 +67,10 @@ ht-degree: 0%
 QPT v1.1.87에는 다음 패치가 포함됩니다.
 
 1. **AC-17867**: Adobe Commerce 2.4.9로 업그레이드한 후 레거시 [!DNL Redis], [!DNL Valkey], 파일 및 L1/L2 캐시 구성이 작동하지 않는 문제를 해결했습니다.
+1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: 고급 보고를 위해 대용량 데이터 세트를 내보내지 못하는 문제를 해결했습니다.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: 구성이 변경되지 않았는데도 배포 중에 [!DNL Customer Grid] 인덱서가 무효화되어 불필요한 전체 색인 재지정이 트리거되는 문제를 해결했습니다.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: 상태가 **[!UICONTROL Global]** 범위에 구성되어 있고 변경되지 않았더라도 특정 스토어 보기에 대한 제품을 권한이 제한된 관리 사용자로 저장하면 제품을 사용하지 않도록 설정할 수 있는 문제를 해결했습니다.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: 특히 큰 제품 카탈로그 또는 많은 공유 카탈로그 할당이 있는 스토어에서 공유 카탈로그를 사용하는 고객의 장바구니에 제품 추가가 느려지는 문제를 해결했습니다.
-1. **ACP2E-5278**: [!DNL Advanced Reporting]에 대한 대용량 데이터 세트를 내보내지 못하는 문제를 해결했습니다.
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**: 데이터베이스 교착 상태 또는 &quot;트리거가 이미 있습니다&quot; 오류로 인해 동일한 데이터베이스 테이블에 대한 구독의 동시 업데이트가 실패할 수 있는 문제를 해결했습니다.
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: 업데이트에서 계정 필드만 변경하는 경우에도 고객의 저장된 주소 수가 증가하여 updateCustomerV2 GraphQL 돌연변이가 응답하는 데 더 오래 걸리는 문제를 해결했습니다.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: 세율을 만들거나 편집할 때 PHP 8.5 사용 중단 오류가 표시되는 문제를 수정합니다.
@@ -83,7 +83,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]** 및 **[!UICONTROL Display Shipping Amount]**&#x200B;이(가) 모두 `Including Tax`(으)로 설정되어 있을 때 GraphQL 제품 가격이 세금 없이 반환되는 문제를 해결했습니다.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: 범주 권한이 동시에 처리되는 동안 공유 카탈로그를 업데이트하면 잠금 대기 시간 초과가 발생할 수 있는 문제를 해결했습니다.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: 동시 주문 처리 중에 **[!UICONTROL Manage Stock]**&#x200B;이(가) 비활성화될 때 고객이 제품 체크아웃을 완료할 수 없는 문제를 해결합니다.
-1. **ACP2E-5496**: 체크아웃 시 협상 가능한 견적의 주문 요약에 $0.00 배송 금액 대신 원래 배송 비율이 표시되는 문제를 해결합니다.
+1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**: 체크아웃 시 협상 가능한 견적에 대해 **[!UICONTROL Order Summary]**&#x200B;에서 협상된 $0.00 배송 금액 대신 원래 배송 비율이 표시되는 문제를 해결합니다.
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: **[!UICONTROL Show Telephone]**&#x200B;이(가) *선택 사항*(으)로 설정되어 있더라도 전화 번호를 생략하면 GraphQL에서 장바구니에 청구 또는 배송 주소 설정 요청이 거부되는 문제를 해결했습니다.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: 필요한 변경 로그 테이블이 누락되었다는 오류와 함께 인덱서를 **[!UICONTROL Update on Save]**&#x200B;에서 **[!UICONTROL Update by Schedule]**(으)로 전환하지 못하는 문제를 해결했습니다.
 1. **ACP2E-5522**: `X-Adobe-Company` 헤더가 요청에 포함된 경우 `updateCustomerV2` GraphQL 돌연변이가 기본이 아닌 웹 사이트에서 고객에 대한 고객 사용자 지정 특성 값을 저장하지 않는 문제를 해결합니다.
