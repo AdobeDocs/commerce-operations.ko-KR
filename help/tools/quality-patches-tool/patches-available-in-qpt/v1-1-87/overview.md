@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # 개요: [!DNL Quality Patches Tool]&#x200B;(QPT) v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: 변수가 있는 전자 메일 템플릿을 미리 보면 오류가 발생하는 문제를 해결했습니다.
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: URL 키 변경 후 오래된 저장소 보기 URL 경로, URL 키를 **[!UICONTROL Use Default Value]**(으)로 재설정할 때 잘못된 URL 경로 업데이트, 많은 URL 재쓰기가 있는 저장소에서 범주를 이동할 때 오류, 이동된 범주 및 해당 하위 범주에 대한 URL 경로 재계산 누락 등 범주 URL 관리와 관련된 문제가 수정되었습니다.
 1. **ACP2E-5326**: 하위 범주에 자체 URL 키 재정의가 없는 한 상위 범주의 URL 키를 저장소 보기의 기본값으로 되돌리면 모든 저장소 보기에 사용되는 값과 일치하는 경우에도 하위 범주 URL 경로가 재정의되는 문제를 해결합니다.
-1. **ACP2E-5411**: 회사 사용자의 계정 정보를 저장할 때 활성 액세스 토큰이 예기치 않게 취소되는 문제를 해결합니다.
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**: 회사에 할당되지 않은 고객의 계정 정보를 저장하면 B2B 웹 사이트에서 고객의 활성 액세스 토큰이 예기치 않게 취소되는 문제가 해결되었습니다.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]** 및 **[!UICONTROL Display Shipping Amount]**&#x200B;이(가) 모두 `Including Tax`(으)로 설정되어 있을 때 GraphQL 제품 가격이 세금 없이 반환되는 문제를 해결했습니다.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: 범주 권한이 동시에 처리되는 동안 공유 카탈로그를 업데이트하면 잠금 대기 시간 초과가 발생할 수 있는 문제를 해결했습니다.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: 동시 주문 처리 중에 **[!UICONTROL Manage Stock]**&#x200B;이(가) 비활성화될 때 고객이 제품 체크아웃을 완료할 수 없는 문제를 해결합니다.
