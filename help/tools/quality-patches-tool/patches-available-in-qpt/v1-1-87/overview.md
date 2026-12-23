@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -86,7 +86,7 @@ QPT v1.1.87에는 다음 패치가 포함됩니다.
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**: 체크아웃 시 협상 가능한 견적에 대해 **[!UICONTROL Order Summary]**&#x200B;에서 협상된 $0.00 배송 금액 대신 원래 배송 비율이 표시되는 문제를 해결합니다.
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: **[!UICONTROL Show Telephone]**&#x200B;이(가) *선택 사항*(으)로 설정되어 있더라도 전화 번호를 생략하면 GraphQL에서 장바구니에 청구 또는 배송 주소 설정 요청이 거부되는 문제를 해결했습니다.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: 필요한 변경 로그 테이블이 누락되었다는 오류와 함께 인덱서를 **[!UICONTROL Update on Save]**&#x200B;에서 **[!UICONTROL Update by Schedule]**(으)로 전환하지 못하는 문제를 해결했습니다.
-1. **ACP2E-5522**: `X-Adobe-Company` 헤더가 요청에 포함된 경우 `updateCustomerV2` GraphQL 돌연변이가 기본이 아닌 웹 사이트에서 고객에 대한 고객 사용자 지정 특성 값을 저장하지 않는 문제를 해결합니다.
+1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**: `X-Adobe-Company` 헤더가 요청에 포함된 경우 `updateCustomerV2` GraphQL 돌연변이가 기본이 아닌 웹 사이트에서 고객에 대한 고객 사용자 지정 특성 값을 저장하지 않는 문제를 해결합니다.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: 고객 세그먼트가 많은 스토어와 고객 세그먼트를 기반으로 한 장바구니 가격 규칙 할인이 느리게 반응하는 GraphQL 장바구니 작업이 발생하는 문제를 해결했습니다. 또한 자격 있는 제품을 장바구니에 추가하거나 장바구니에서 제거할 때 업데이트되지 않습니다.
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: `persistent_clear_expired` cron 작업이 실행될 때 만료된 영구 따옴표가 지워지지 않는 문제를 해결했습니다.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: 스토어 보기에 대해 제품 특성이 명시적으로 비어 있을 때 카탈로그 가격 규칙이 제품 가격을 0으로 줄이는 문제를 해결했습니다.
