@@ -1,6 +1,6 @@
 ---
-title: '개요: [!DNL Quality Patches Tool] (QPT) v1.1.87'
-description: 이 하위 섹션에서는 [!DNL Quality Patches Tool] (QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
+title: '개요: [!DNL Quality Patches Tool](QPT) v1.1.87'
+description: 이 하위 섹션에서는 [!DNL Quality Patches Tool](QPT) v1.1.87에서 사용할 수 있는 패치로 해결된 문제에 대한 자세한 설명을 제공합니다.
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ ht-degree: 0%
 
 QPT v1.1.87에는 다음 패치가 포함됩니다.
 
-1. **AC-17867**: Adobe Commerce 2.4.9로 업그레이드한 후 레거시 [!DNL Redis], [!DNL Valkey], 파일 및 L1/L2 캐시 구성이 작동하지 않는 문제를 해결했습니다.
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**: Adobe Commerce 2.4.9로 업그레이드한 후 레거시 [!DNL Redis], [!DNL Valkey], 파일 및 L1/L2 캐시 구성이 작동하지 않는 문제를 해결했습니다.
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: 고급 보고를 위해 대용량 데이터 세트를 내보내지 못하는 문제를 해결했습니다.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: 구성이 변경되지 않았는데도 배포 중에 [!DNL Customer Grid] 인덱서가 무효화되어 불필요한 전체 색인 재지정이 트리거되는 문제를 해결했습니다.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: 상태가 **[!UICONTROL Global]** 범위에 구성되어 있고 변경되지 않았더라도 특정 스토어 보기에 대한 제품을 권한이 제한된 관리 사용자로 저장하면 제품을 사용하지 않도록 설정할 수 있는 문제를 해결했습니다.
