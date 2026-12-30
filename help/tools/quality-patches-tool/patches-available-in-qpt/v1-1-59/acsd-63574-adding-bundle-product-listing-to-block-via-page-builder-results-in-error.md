@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-63574:  [!DNL Page Builder] 을(를) 통해 차단할 [!UICONTROL Bundle Product] 목록을 추가하면 오류가 발생합니다.'
-description: 'ACSD-63574 패치를 적용하여 ''확인란'' 또는 ''다중 선택'' 옵션이 있는 **[!UICONTROL Bundle Product]**을(를) 통해 블록에 추가하면 오류가 발생하는 Adobe Commerce 문제를 해결합니다. [!DNL Page Builder] '
+title: 'ACSD-63574: [!DNL Page Builder]을(를) 통해 차단할 [!UICONTROL Bundle Product] 목록을 추가하면 오류가 발생합니다.'
+description: ACSD-63574 패치를 적용하여 [!DNL Page Builder]을(를) 통해 블록에 '확인란' 또는 '다중 선택** 옵션이 있는 **[!UICONTROL Bundle Product]'을(를) 추가하면 오류가 발생하는 Adobe Commerce 문제를 해결합니다.
 feature: Page Builder, Page Content
 role: Admin, Developer
 exl-id: bb56c0c2-e094-4173-8260-da154df79748
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '352'
 ht-degree: 0%
-
 ---
-
 # ACSD-63574: [!DNL Page Builder]을(를) 통해 차단할 [!UICONTROL Bundle Product] 목록을 추가하면 오류가 발생합니다.
 
 ACSD-63574 패치는 [!DNL Page Builder]을(를) 통해 `Checkbox` 또는 `Multi Select` 옵션이 있는 **[!UICONTROL Bundle Product]**&#x200B;을(를) 블록에 추가하면 오류가 발생하는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.59가 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-63574입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
@@ -26,9 +25,7 @@ Adobe Commerce(모든 배포 방법) 2.4.4-p10
 
 Adobe Commerce(모든 배포 방법) 2.4.4 - 2.4.4-p11
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 
@@ -65,7 +62,7 @@ report.CRITICAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 11
 개별 패치를 적용하려면 배포 방법에 따라 다음 링크를 사용합니다.
 
 * Adobe Commerce 또는 Magento Open Source 온-프레미스: [!DNL Quality Patches Tool] 가이드의 [[!DNL Quality Patches Tool] > 사용량](/help/tools/quality-patches-tool/usage.md)
-* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
+* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
 
 
 ## 관련 읽기

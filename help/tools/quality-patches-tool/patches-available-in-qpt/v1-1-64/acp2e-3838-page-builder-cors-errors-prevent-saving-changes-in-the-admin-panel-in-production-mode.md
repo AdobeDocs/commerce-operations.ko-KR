@@ -1,17 +1,16 @@
 ---
 title: 'ACP2E-3838: [!DNL Page Builder] CORS 오류로 인해 프로덕션 모드의 관리 패널에서 변경 사항이 저장되지 않습니다.'
-description: ACP2E-3838 패치를 적용하여  [!DNL Page Builder] CORS 오류로 인해 프로덕션 모드의 관리 패널에 변경 사항이 저장되지 않는 Adobe Commerce 문제를 해결합니다.
+description: ACP2E-3838 패치를 적용하여 [!DNL Page Builder] CORS 오류로 인해 프로덕션 모드의 관리 패널에 변경 내용이 저장되지 않는 Adobe Commerce 문제를 해결합니다.
 feature: Page Builder, Page Content, Admin Workspace
 role: Admin, Developer
 exl-id: 0d590c0e-e21c-4553-a0a3-9332e22796f3
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '309'
 ht-degree: 0%
-
 ---
-
 # ACP2E-3838: [!DNL Page Builder] CORS 오류로 인해 프로덕션 모드의 관리 패널에서 변경 사항이 저장되지 않습니다.
 
 ACP2E-3838 패치는 [!DNL Page Builder] CORS 오류로 인해 프로덕션 모드의 관리 패널에서 변경 사항이 저장되지 않는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64가 설치되어 있을 때 사용할 수 있습니다. 패치 ID는 ACP2E-3838입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
@@ -26,9 +25,7 @@ ACP2E-3838 패치는 [!DNL Page Builder] CORS 오류로 인해 프로덕션 모�
 
 * Adobe Commerce(모든 배포 방법) 2.4.4-p9 - 2.4.4-p12, 2.4.5-p8 - 2.4.5-p11, 2.4.6-p6 - 2.4.6-p9, 2.4.7 - 2.4.7-p4
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 
@@ -57,7 +54,7 @@ ACP2E-3838 패치는 [!DNL Page Builder] CORS 오류로 인해 프로덕션 모�
 개별 패치를 적용하려면 배포 방법에 따라 다음 링크를 사용합니다.
 
 * Adobe Commerce 또는 Magento Open Source 온-프레미스: [!DNL Quality Patches Tool] 가이드의 [[!DNL Quality Patches Tool] > 사용량](/help/tools/quality-patches-tool/usage.md)
-* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
+* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
 
 ## 관련 읽기
 

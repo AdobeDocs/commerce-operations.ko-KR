@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '329'
 ht-degree: 0%
 ---
 # ACSD-58108: 조인 테이블 이름이 누락되어 order grid 사용자 지정 모듈 확장에서 SQL 오류가 발생합니다
@@ -40,9 +41,7 @@ ACSD-58108 패치는 주문 그리드 사용자 정의 모듈 확장에서 누�
 
 * Adobe Commerce(모든 배포 방법) 2.4.6 - 2.4.7-p6
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 
@@ -50,12 +49,12 @@ ACSD-58108 패치는 주문 그리드 사용자 정의 모듈 확장에서 누�
 
 <u>재현 단계</u>:
 
-&#x200B;01. 2.4-develop 인스턴스를 설치합니다.
-&#x200B;02. 새 주문을 만듭니다.
-&#x200B;03. SQL 확장을 사용하여 사용자 지정 모듈을 설치합니다.
-&#x200B;04. **[!UICONTROL Admin]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**(으)로 이동합니다.
-&#x200B;05. **[!UICONTROL Purchase Date]** 필터를 적용하고 결과를 기다립니다.
-&#x200B;06. **[!UICONTROL Product SKU]** 필터를 적용합니다.
+01. 2.4-develop 인스턴스를 설치합니다.
+02. 새 주문을 만듭니다.
+03. SQL 확장을 사용하여 사용자 지정 모듈을 설치합니다.
+04. **[!UICONTROL Admin]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**(으)로 이동합니다.
+05. **[!UICONTROL Purchase Date]** 필터를 적용하고 결과를 기다립니다.
+06. **[!UICONTROL Product SKU]** 필터를 적용합니다.
 
 <u>예상 결과</u>:
 
@@ -70,7 +69,7 @@ ACSD-58108 패치는 주문 그리드 사용자 정의 모듈 확장에서 누�
 개별 패치를 적용하려면 배포 방법에 따라 다음 링크를 사용합니다.
 
 * Adobe Commerce 또는 Magento Open Source 온-프레미스: [!DNL Quality Patches Tool] 가이드의 [[!DNL Quality Patches Tool] > 사용량](/help/tools/quality-patches-tool/usage.md)
-* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
+* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
 
 ## 관련 읽기
 
