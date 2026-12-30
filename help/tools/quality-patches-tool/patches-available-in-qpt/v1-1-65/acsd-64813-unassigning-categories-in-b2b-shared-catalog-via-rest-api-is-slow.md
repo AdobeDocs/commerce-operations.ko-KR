@@ -60,7 +60,7 @@ REST API를 통해 [!DNL B2B] 공유 카탈로그에서 범주 할당을 취소�
 
 1. **[!UICONTROL B2B]**, **[!UICONTROL Company]** 및 **[!UICONTROL Shared Catalog]**&#x200B;을(를) 사용하도록 설정합니다.
 1. 30,000개의 활성 재고 제품을 생성합니다.
-1. [사용자 지정 공유 카탈로그](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls)를 만들고 모든 제품을 할당합니다.
+1. [사용자 지정 공유 카탈로그](https://experienceleague.adobe.com/ko/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls)를 만들고 모든 제품을 할당합니다.
 1. 기본 루트 범주 아래에 새 범주를 만들고 몇 가지 제품을 할당합니다.
 1. 관리 토큰을 사용하여 새 범주 ID로 REST API 끝점 `rest/all/V1/sharedCatalog/<shared_catalog_id>/assignCategories`을(를) 호출하십시오.
 
@@ -97,7 +97,7 @@ REST API를 통해 [!DNL B2B] 공유 카탈로그에서 범주 할당을 취소�
 개별 패치를 적용하려면 배포 방법에 따라 다음 링크를 사용합니다.
 
 * Adobe Commerce 또는 Magento Open Source 온-프레미스: [!DNL Quality Patches Tool] 가이드의 [[!DNL Quality Patches Tool] > 사용량](/help/tools/quality-patches-tool/usage.md)
-* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
+* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
 
 ## 관련 읽기
 

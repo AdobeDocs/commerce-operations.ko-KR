@@ -29,7 +29,7 @@ ht-degree: 0%
 ---
 # ACSD-61667: 출하 생성을 위한 재고 성과 향상
 
-ACSD-61667 패치는 [[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/introduction)&#x200B;(이전 MSI) 픽업 스토어에서 여러 소스를 사용할 수 있게 되면 판매자가 주문을 배달할 수 없는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53이 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-61667입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
+ACSD-61667 패치는 [[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/ko/docs/commerce-admin/inventory/introduction)&#x200B;(이전 MSI) 픽업 스토어에서 여러 소스를 사용할 수 있게 되면 판매자가 주문을 배달할 수 없는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53이 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-61667입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
 
 ## 영향을 받는 제품 및 버전
 
@@ -73,7 +73,7 @@ Adobe Commerce 인벤토리 모듈이 설치되고 활성화됩니다.
 개별 패치를 적용하려면 배포 방법에 따라 다음 링크를 사용합니다.
 
 * Adobe Commerce 또는 Magento Open Source 온-프레미스: [!DNL Quality Patches Tool] 가이드의 [[!DNL Quality Patches Tool] > 사용량](/help/tools/quality-patches-tool/usage.md)
-* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
+* 클라우드 인프라의 Adobe Commerce: Commerce on Cloud Infrastructure 안내서의 [업그레이드 및 패치 > 패치 적용](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches).
 
 ## 관련 읽기
 
