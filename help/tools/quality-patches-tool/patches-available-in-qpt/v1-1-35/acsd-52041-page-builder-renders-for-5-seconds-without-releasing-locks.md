@@ -5,13 +5,12 @@ feature: Page Builder
 role: Admin, Developer
 exl-id: 48a7fc36-e98a-4a4e-bed3-248d7d73f6cb
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '382'
+source-wordcount: '323'
 ht-degree: 0%
-
 ---
-
 # ACSD-52041: 페이지 빌더 렌더링이 잠금을 해제하지 않음
 
 ACSD-52041 패치는 잠금 해제 없이 5초 동안 페이지 빌더가 렌더링되는 문제를 해결합니다. 이 패치는 [!DNL Quality Patches Tool (QPT)] 1.1.48이 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-52041-v2입니다. 이 문제는 Adobe Commerce 2.4.7에서 수정됩니다.
@@ -28,9 +27,7 @@ ACSD-52041 패치는 잠금 해제 없이 5초 동안 페이지 빌더가 렌더
 
 
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 
 ## 문제

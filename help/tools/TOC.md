@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce에서 사용할 수 있는 다양한 도�
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '11876'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,25 @@ ht-degree: 0%
       - [ACP2E-5050: 관리자에서 RMA를 보거나 저장하면 작업 로그 보고서에 RMA 번호가 표시되지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [개요: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522: GraphQL updateCustomerV2 돌연변이는 X-Adobe-Company 헤더가 있는 기본값이 아닌 웹 사이트에 사용자 지정 속성을 저장하지 않습니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+      - [ACP2E-5550: 구성 가능한 제품 변형이 규칙에 동일한 우선순위가 있는 경우 카탈로그 가격 규칙 할인과 일치하지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
+      - [ACP2E-5326: 상위 범주 [!UICONTROL URL Key]을(를) [!UICONTROL Use Default Value]&#x200B;(으)로 재설정한 후 하위 범주 URL 경로가 재정의된 상태로 유지됩니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
+      - [AC-17867: 레거시 캐시와 Sympony L2 캐시의 하위 호환성](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
+      - [ACP2E-5411: 회사가 활성화될 때 계정 정보를 저장할 때 고객 액세스 토큰이 해지됨](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
+      - [ACP2E-5278: 고급 보고에서 큰 데이터 세트를 내보낼 수 없음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
+      - [ACP2E-5496: 체크아웃 시 협상 가능한 견적에 대해 $0.00 대신 최초 배송 비율이 표시됨](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
+      - [ACP2E-5498: 전화 표시가 선택 사항인 경우 전화 번호 없이 GraphQL 주소 요청이 거부됨](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
+      - [ACP2E-5390: URL 키 변경 사항 및 URL 재작이 많은 저장소의 범주 이동과 관련된 범주 URL 관리 문제](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
+      - [ACP2E-3493: persistent_clear_expired cron 작업에서 만료된 영구 견적이 지워지지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
+      - [ACP2E-5252: 제한된 관리자 사용자가 스토어 보기 변경 사항을 저장할 때 제품 상태가 예기치 않게 변경됩니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
+      - [ACP2E-5375: 동시 구독 업데이트 시 데이터베이스 교착 상태 또는 &quot;트리거가 이미 존재합니다&quot; 오류 발생](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+      - [ACP2E-5240: 주문 배치 중 오류 발생 후 재고 예약이 지워지지 않음](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+      - [ACP2E-5441: 카탈로그와 배송료가 세금 포함 표시되는 경우 GraphQL 제품 가격이 세금 없이 반환됨](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532: 많은 고객 세그먼트 및 세그먼트 기반 장바구니 가격 규칙을 사용하여 GraphQL 장바구니 작업을 느리게 합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477: 범주 권한이 동시에 처리되는 동안 공유 카탈로그를 업데이트할 때 대기 시간 초과 잠금](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547: 스토어 조회용 속성이 비어 있을 때 카탈로그 가격 규칙이 제품 가격을 0으로 낮춥니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167: 고객 그리드 인덱서는 구성이 변경되지 않은 경우 배포 시 전체 색인 재지정을 트리거합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054: 현재 웹 사이트에 할당되지 않은 제품을 장바구니에 추가하고 구매할 수 있습니다.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367: 고객 세그먼트와 일치하는 게스트 방문자에 대한 전체 페이지 캐시 조각화](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346: UpdateCustomerV2 돌연변이 응답 시간이 고객 주소 수로 증가](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457: 동시 주문 처리 중 재고 관리가 비활성화되어 체크아웃이 실패합니다](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)

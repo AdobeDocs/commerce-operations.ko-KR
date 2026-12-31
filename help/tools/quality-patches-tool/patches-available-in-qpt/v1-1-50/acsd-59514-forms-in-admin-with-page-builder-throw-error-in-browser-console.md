@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-59514: 관리자의 Forms( [!DNL Page Builder] 브라우저 콘솔에 오류 발생)'
-description: ACSD-59514 패치를 적용하여  [!DNL Page Builder] 이(가) 있는 관리자의 양식이 잠금을 해제하지 않고 5초 동안 "[!DNL Page Builder]" 오류를 발생시키는 Adobe Commerce 문제를 해결합니다." 을 클릭합니다. 양식을 제출한 후 브라우저 콘솔에서 변경 사항을 저장할 수 없습니다.
+title: 'ACSD-59514: 관리자의 Forms([!DNL Page Builder] 포함)에서 브라우저 콘솔에 오류가 발생합니다.'
+description: ACSD-59514 패치를 적용하여 [!DNL Page Builder]이(가) 있는 관리자의 양식에서 "[!DNL Page Builder]"이(가) 잠금을 해제하지 않고 5초 동안 렌더링하는 동안 오류가 발생하는 Adobe Commerce 문제를 해결합니다." 을 클릭합니다. 양식을 제출한 후 브라우저 콘솔에서 변경 사항을 저장할 수 없습니다.
 feature: Page Builder
 role: Admin, Developer
 exl-id: 3d1167d2-0a75-48ac-bc31-5bbd3c4a409e
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '383'
 ht-degree: 0%
-
 ---
-
 # ACSD-59514: 관리자의 Forms([!DNL Page Builder] 포함)에서 브라우저 콘솔에 오류가 발생합니다.
 
 ACSD-59514 패치는 [!DNL Page Builder]을(를) 가진 관리자의 양식에서 *[!DNL Page Builder]이(가) 잠금을 해제하지 않고 5초 동안 렌더링하는 오류를 throw하는 문제를 해결합니다.* 을 클릭합니다. 양식을 제출한 후 브라우저 콘솔에서 변경 사항을 저장할 수 없습니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.50이 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-59514입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
@@ -26,9 +25,7 @@ ACSD-59514 패치는 [!DNL Page Builder]을(를) 가진 관리자의 양식에�
 
 * Adobe Commerce(모든 배포 방법) 2.4.4 - 2.4.6-p7
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 

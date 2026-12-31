@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '354'
+source-wordcount: '295'
 ht-degree: 0%
 ---
 # ACP2E-3767: 번들 제품을 저장한 후 마지막 번들 옵션이 다시 나타납니다
@@ -40,9 +41,7 @@ ACP2E-3767 패치는 번들 제품을 저장한 후 마지막 번들 옵션이 �
 
 * Adobe Commerce(모든 배포 방법) 2.4.4 - 2.4.8-p1
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 

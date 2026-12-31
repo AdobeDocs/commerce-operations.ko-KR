@@ -5,9 +5,10 @@ feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '339'
 ht-degree: 0%
 ---
 # ACSD-64111: [!DNL Page Builder]에서 제품 구성 요소에 대한 중첩 조건을 설정할 때 *InvalidArgumentException: 클래스가 존재하지 않습니다* 오류가 수정되었습니다.
@@ -23,9 +24,7 @@ ACSD-64111 패치가 [!DNL Page Builder]에서 제품 구성 요소에 대한 �
 
 * Adobe Commerce(모든 배포 방법) 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 

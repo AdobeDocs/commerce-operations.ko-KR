@@ -1,5 +1,5 @@
 ---
-source-git-commit: e99aca6f4639719e182f85b24f305cc63441712d
+source-git-commit: 8da0cbaa10b8ba8ea848b50393b74d1d0f99a844
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -36,7 +36,7 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>Adobe Commerce 관리 UI SDK</td>
-          <td>5.2.0</td>
+          <td>5.2.1</td>
           <td>2.0+</td>
           <td>1.3+</td>
           <td>1.3+</td>
@@ -62,7 +62,7 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>Commerce용 Adobe Experience Manager Assets 통합</td>
-          <td>1.4.12</td>
+          <td>1.4.13</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>1.0.20+</td>

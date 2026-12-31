@@ -19,14 +19,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '328'
 ht-degree: 0%
 ---
 # ACSD-60590: 집계된 베스트셀러 일일 보고서 생성 성능 향상
 
-ACSD-60590 패치는 베스트셀러 집계 일일 보고서가 대량 주문 건수에 대해 생성하는 데 상당한 시간이 걸리는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=ko) 1.1.52가 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-60590입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
+ACSD-60590 패치는 베스트셀러 집계 일일 보고서가 대량 주문 건수에 대해 생성하는 데 상당한 시간이 걸리는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.52가 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-60590입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
 
 ## 영향을 받는 제품 및 버전
 
@@ -38,9 +39,7 @@ ACSD-60590 패치는 베스트셀러 집계 일일 보고서가 대량 주문 �
 
 * Adobe Commerce(모든 배포 방법) 2.4.4 - 2.4.6-p7
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 

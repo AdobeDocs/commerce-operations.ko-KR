@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-48857:  [!DNL Page Builder] (으)로 편집한 후 변경 내용을 저장할 수 없음'
-description: ACSD-48857 패치를 적용하여  [!DNL Page Builder] (으)로 편집한 후 사용자가 변경 사항을 저장할 수 없는 Adobe Commerce 문제를 해결합니다.
+title: 'ACSD-48857: [!DNL Page Builder] (으)로 편집한 후 변경 내용을 저장할 수 없음'
+description: '[!DNL Page Builder]을(를) 사용하여 편집한 후 사용자가 변경 내용을 저장할 수 없는 Adobe Commerce 문제를 해결하려면 ACSD-48857 패치를 적용하십시오.'
 feature: Admin Workspace, CMS, Page Builder
 role: Admin
 exl-id: b03cd597-8fef-4528-9699-793dc61d34da
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '321'
 ht-degree: 0%
-
 ---
-
 # ACSD-48857: [!DNL Page Builder]&#x200B;(으)로 편집한 후 변경 내용을 저장할 수 없음
 
 ACSD-48857 패치는 [!DNL Page Builder]&#x200B;(으)로 편집한 후 사용자가 변경 사항을 저장할 수 없는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.28이 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-48857입니다. 이 문제는 Adobe Commerce 2.4.7에서 수정됩니다.
@@ -26,9 +25,7 @@ ACSD-48857 패치는 [!DNL Page Builder]&#x200B;(으)로 편집한 후 사용자
 
 * Adobe Commerce(모든 배포 방법) 2.4.3 - 2.4.6
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 

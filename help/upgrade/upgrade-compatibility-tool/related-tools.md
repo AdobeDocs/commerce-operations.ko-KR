@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '263'
 ht-degree: 0%
 ---
 # [!DNL Upgrade Compatibility Tool]개의 관련 도구
@@ -35,3 +35,5 @@ ht-degree: 0%
   >[!DNL AmpersandHQ]은(는) Adobe 공식 도구가 아닙니다.
 
 - **[!DNL Quality Patches Tool]**: Adobe Commerce용 품질 패치를 제공하는 명령줄 도구입니다. 자세한 내용은 [[!DNL Quality patches tool] 사용 안내서](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko){target="_blank"}를 참조하세요.
+
+- **Commerce 업그레이드 도구 키트**: 클라우드 인프라(PaaS)에서 Adobe Commerce을 업그레이드하는 AI 안내 워크플로입니다. 이 서비스는 [!DNL Upgrade Compatibility Tool]&#x200B;(UCT) 결과를 사용하여 업그레이드 평가, 계획 및 개발자가 승인한 변경 사항을 지원하며 현재 Beta 버전으로 제공됩니다. 자세한 내용은 [Commerce 업그레이드 도구 키트 개요](../commerce-upgrade-toolkit/overview.md)를 참조하세요.

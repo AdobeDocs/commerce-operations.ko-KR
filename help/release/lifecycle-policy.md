@@ -3,7 +3,7 @@ title: 소프트웨어 수명 주기 정책
 description: Adobe Commerce 표준 지원, 확장 지원 및 각 릴리스 라인의 지원 종료 날짜가 포함된 보안 전용 전환 기간에 대해 알아봅니다.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-12-09
+last-update: 2026-12-15
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,9 +15,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
+source-git-commit: d22c483644bb746412e7b05d2589dee4d48f2ce9
 workflow-type: tm+mt
-source-wordcount: '1557'
+source-wordcount: '1589'
 ht-degree: 0%
 ---
 
@@ -33,13 +33,13 @@ GA(General Availability) 날짜로부터 3년의 표준 지원 기간. 표준 �
 
 - **품질 수정** - 고객은 [Adobe Commerce 지원](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)에 문의하거나 셀프서비스 [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko)을 통해 품질 수정 사항에 액세스할 수 있습니다.
 
-- **보안 수정 사항** - Adobe은 3년 지원 기간 동안 누적 [보안 패치](versioning-policy.md#security-patch-release)를 통해 보안 수정 사항을 제공합니다. CVSS(Common Vulnerability Scoring System) 점수가 9.0 이상인 취약성의 경우 Adobe은 선택적 [격리된 중요 보안 수정](versioning-policy.md#isolated-critical-security-fix)도 릴리스합니다.
+- **보안 수정 사항** - Adobe은 3년 지원 기간 동안 누적 [보안 패치](versioning-policy.md#security-patch-release)를 통해 보안 수정 사항을 제공합니다. CVSS(Common Vulnerability Scoring System) 점수가 높은 중요한 취약성의 경우 Adobe은 선택적 [격리된 중요한 보안 수정](versioning-policy.md#isolated-critical-security-fix)도 릴리스합니다.
 
 - **핫픽스** - 제로 데이 취약성과 같은 중요한 보안 문제에 대해 Adobe은 지원되는 버전의 모든 고객에게 최신 패치 또는 보안 패치 릴리스가 아닌 경우에도 [핫픽스](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-)을 제공합니다. 핫픽스는 포괄적이지 않으며 최신 릴리스로 업그레이드하여 해결되는 모든 보안 문제를 해결하지는 않습니다.
 
 ## 확장 지원
 
-- Adobe은 고객이 가능한 한 빨리 업그레이드하도록 권장합니다. 그러나 업그레이드 계획 및 비즈니스 요구 사항에 맞게 보다 높은 유연성을 제공하기 위해 Adobe은 버전 2.4.6 및 2.4.7에서 Adobe Commerce 고객을 위해 추가 비용 없이 1년간의 추가 지원을 제공합니다. 지원 확장에는 핵심 애플리케이션에 대한 품질 및 보안 패치가 포함됩니다. Adobe Commerce 2.4.4 및 2.4.5 버전에 대한 확장 지원은 계획대로 2026년 4월과 8월에 종료됩니다.
+- Adobe은 고객이 가능한 한 빨리 업그레이드하도록 권장합니다. 그러나 업그레이드 계획 및 비즈니스 요구 사항에 맞게 보다 높은 유연성을 제공하기 위해 Adobe은 버전 2.4.6 및 2.4.7에서 Adobe Commerce 고객을 위해 추가 비용 없이 1년간의 추가 지원을 제공합니다. 지원 확장에는 핵심 애플리케이션에 대한 품질 및 보안 패치가 포함됩니다. Adobe은 이 기간 동안 타사 서비스 및 소프트웨어 종속성에 대한 보안 및 품질 수정 사항을 제공하지 않습니다. Adobe Commerce 2.4.4 및 2.4.5 버전에 대한 확장 지원은 계획대로 2026년 4월과 8월에 종료됩니다.
 
 >[!NOTE]
 >
@@ -50,11 +50,11 @@ GA(General Availability) 날짜로부터 3년의 표준 지원 기간. 표준 �
 확장 지원이 2025년 또는 2026년에 종료된 버전 2.4.4, 2.4.5 및 확장 지원이 2027년 8월 31일에 종료되는 버전 2.4.6에만 사용할 수 있는 일회성 제한 전환 기간입니다. 보안 전용 전환 기간은 2.4.4 및 2.4.5에 대한 제한된 보안 수정 사항(품질 수정 사항 없음)과 2.4.6에 대한 보안 전용 -p 패치를 제공합니다.
 
 Adobe Commerce 2.4.6의 경우 이 기간은 2027년 9월 1일부터 2028년 5월 31일까지 계속됩니다. Adobe은 새로운 품질 수정 없이 보안 전용 `-p` 패치(예: `2.4.6-p24`, `2.4.6-p25` 및 `2.4.6-p26`)를 계속 릴리스합니다. Adobe Commerce 지원 팀에서는 이 기간 동안 제기된 기능 버그에 대한 수정 사항을 제공하지 않습니다.
-
 이 기간 동안:
 
 - Adobe은 2.4.4 및 2.4.5에 대해 격리된 보안 패치와 2.4.6에 대해 보안 전용 `-p` 패치를 출시합니다.
 - Adobe은 Adobe Commerce 지원을 통해 품질 수정, [!DNL Quality Patches Tool] 패치 또는 엔지니어링 지원을 제공하지 않습니다.
+- Adobe은 이 기간 동안 타사 서비스 및 소프트웨어 종속성에 대한 보안 수정 사항을 제공하지 않습니다.
 - PCI 규정 준수는 보장되지 않습니다. [PHP 수명 종료 및 PCI 규정 준수](#php-end-of-life-and-pci-compliance)를 참조하세요.
 - 격리된 보안 패치는 Adobe Commerce 고객만 사용할 수 있으며 Magento Open Source은 사용할 수 없습니다.
 

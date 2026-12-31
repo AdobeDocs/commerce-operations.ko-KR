@@ -3,7 +3,6 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
 # 클라우드용 PHP 확장
 
@@ -26,31 +25,31 @@ ht-degree: 0%
             <td>
                 bcmath<br>
                 bz2<br>
-                캘린더<br>
+                달력<br>
                 exif<br>
                 gd<br>
                 gettext<br>
-                intl<br>
+                국제<br>
                 libxml<br>
                 mysqli<br>
                 opcache<br>
                 pcntl<br>
                 pdo_mysql<br>
-                리플렉션<br>
-                soap<br>
+                반사<br>
+                비누<br>
                 소켓<br>
                 SPL<br>
-                standard<br>
-                swool<br>
+                표준<br>
+                스울<br>
                 sysvmsg<br>
                 sysvsem<br>
                 sysvshm<br>
                 zip<br>
-                zlib<br>
+                즐리브<br>
             </td>
             <td>
                 ctype<br>
-                curl<br>
+                컬<br>
                 날짜<br>
                 dba<br>
                 dom<br>
@@ -66,10 +65,10 @@ ht-degree: 0%
                 pcre<br>
                 pdo<br>
                 pdo_sqlite<br>
-                phar<br>
+                파르<br>
                 posix<br>
                 readline<br>
-                세션<br>
+                session<br>
                 sqlite3<br>
                 토큰화기<br>
                 xml<br>
@@ -89,15 +88,15 @@ ht-degree: 0%
                 mysqli<br>
                 oauth<br>
                 pdo_mysql<br>
-                propro<br>
-                pspell<br>
+                프로프로<br>
+                주문<br>
                 raphf<br>
                 기록<br>
-                redis<br>
+                레디스<br>
                 shmop 소켓<br>
                 나트륨<br>
                 ssh2<br>
-                깔끔함<br>
+                단정해<br>
                 xdebug<br>
                 xmlrpc<br>
                 xsl<br>

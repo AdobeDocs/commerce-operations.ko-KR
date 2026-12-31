@@ -41,9 +41,10 @@ topic_v2:
 industry_v2:
   - id: aad1e361-483a-40cf-9a88-144325515074
     internal-label: Retail
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '422'
+source-wordcount: '363'
 ht-degree: 0%
 ---
 # B2B-2598: `storeConfig`, `currency`, `country`, `countries` 및 `availableStores` GraphQl 쿼리에 캐싱 기능을 추가합니다.
@@ -60,9 +61,7 @@ B2B-2598 패치는 `storeConfig`, `currency`, `country`, `countries` 및 `availa
 
 * Adobe Commerce(모든 배포 방법) 2.4.4 - 2.4.6
 
->[!NOTE]
->
->새 [!DNL Quality Patches Tool] 릴리스가 있는 다른 버전에 패치를 적용할 수 있습니다. 패치가 Adobe Commerce 버전과 호환되는지 확인하려면 `magento/quality-patches` 패키지를 최신 버전으로 업데이트하고 [[!DNL Quality Patches Tool]에서 호환성을 확인합니다. 패치 검색 페이지](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ko). 패치 ID를 검색 키워드로 사용하여 패치를 찾습니다.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## 문제
 

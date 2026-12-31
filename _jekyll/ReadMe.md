@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # 개요
@@ -86,7 +86,7 @@ bundle exec rake whatsnew_feedback
 
 일치하는 행, 중복, 일반 텍스트 프로젝트 제목, 소스 문장(있는 경우), 프로젝트 및 행 순서는 변경되지 않습니다. 일치하는 항목이 없는 프로젝트는 생략됩니다. 일치하는 항목이 없으면 출력에는 전체 비피드백 메시지가 한 개 포함됩니다.
 
-입력이 이미 있어야 합니다. `bundle exec rake whatsnew_consolidated`을(를) 새로 고치려면 별도로 실행하십시오. 피드백 작업은 원격 콘텐츠를 가져오거나 프로젝트 구성을 읽거나 입력을 다시 생성하지 않습니다.
+입력이 이미 존재하고 UTF-8 인코딩을 사용해야 합니다. 이 작업은 Ruby의 기본 인코딩에 관계없이 UTF-8로 명시적으로 읽습니다. `bundle exec rake whatsnew_consolidated`을(를) 새로 고치려면 별도로 실행하십시오. 피드백 작업은 원격 콘텐츠를 가져오거나 프로젝트 구성을 읽거나 입력을 다시 생성하지 않습니다.
 
 누락되었거나 형식이 잘못된 입력이 필터링된 기존 포함을 바꾸지 않고 작업에 실패합니다. 입력 파일은 수정되지 않으며 필터링된 출력은 자동으로 게시됩니다.
 
