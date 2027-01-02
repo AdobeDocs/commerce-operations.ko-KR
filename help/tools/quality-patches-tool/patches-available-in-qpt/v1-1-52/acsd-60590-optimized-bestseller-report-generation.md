@@ -27,7 +27,7 @@ ht-degree: 0%
 ---
 # ACSD-60590: 집계된 베스트셀러 일일 보고서 생성 성능 향상
 
-ACSD-60590 패치는 베스트셀러 집계 일일 보고서가 대량 주문 건수에 대해 생성하는 데 상당한 시간이 걸리는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.52가 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-60590입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
+ACSD-60590 패치는 베스트셀러 집계 일일 보고서가 대량 주문 건수에 대해 생성하는 데 상당한 시간이 걸리는 문제를 해결합니다. 이 패치는 [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=ko) 1.1.52가 설치된 경우에 사용할 수 있습니다. 패치 ID는 ACSD-60590입니다. 이 문제는 Adobe Commerce 2.4.8에서 수정됩니다.
 
 ## 영향을 받는 제품 및 버전
 
